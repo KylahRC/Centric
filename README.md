@@ -1,0 +1,2 @@
+# Centric
+A budgeting app 
